@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/hammerhead/288/270_2.png
+avatar-alt: Niklas Schmidtmer
 avatar-link: https://github.com/hammerhead
 avatar-outline: muted
 author: Niklas Schmidtmer

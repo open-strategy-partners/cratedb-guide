@@ -57,8 +57,8 @@ An open source ADO\.NET Data Provider for PostgreSQL, for program written in C#,
 Visual Basic, and F#.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/npgsql/npgsql?label=latest)](https://github.com/npgsql/npgsql)
-[![](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/csharp-npgsql)
+[![Latest release of npgsql/npgsql](https://img.shields.io/github/v/tag/npgsql/npgsql?label=latest)](https://github.com/npgsql/npgsql)
+[![Runnable example](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/csharp-npgsql)
 ```
 :::
 
@@ -72,7 +72,7 @@ Visual Basic, and F#.
 This fork of the official driver was needed prior to CrateDB 4.2.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/npgsql?label=latest)](https://github.com/crate/npgsql)
+[![Latest release of crate/npgsql](https://img.shields.io/github/v/tag/crate/npgsql?label=latest)](https://github.com/crate/npgsql)
 ```
 :::
 
@@ -86,7 +86,7 @@ This fork of the official driver was needed prior to CrateDB 4.2.
 A pure Go driver and toolkit for PostgreSQL.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/jackc/pgx?label=latest)](https://github.com/jackc/pgx)
+[![Latest release of jackc/pgx](https://img.shields.io/github/v/tag/jackc/pgx?label=latest)](https://github.com/jackc/pgx)
 ```
 :::
 
@@ -101,9 +101,9 @@ The official PostgreSQL JDBC Driver.
 For connecting to CrateDB from any environment that supports it.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/pgjdbc/pgjdbc?label=latest)](https://github.com/pgjdbc/pgjdbc)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#java)
-[![](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/java-jdbc)
+[![Latest release of pgjdbc/pgjdbc](https://img.shields.io/github/v/tag/pgjdbc/pgjdbc?label=latest)](https://github.com/pgjdbc/pgjdbc)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#java)
+[![Runnable example](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/java-jdbc)
 ```
 :::
 
@@ -120,7 +120,7 @@ other tweaks. Ignores the `ROLLBACK` statement and the `hstore` and
 `jsonb` extensions.
 ```
 ```{sd-item}
-[![](https://img.shields.io/maven-central/v/io.crate/crate-jdbc?label=latest)](https://github.com/crate/pgjdbc)
+[![Latest release of crate-jdbc on Maven Central](https://img.shields.io/maven-central/v/io.crate/crate-jdbc?label=latest)](https://github.com/crate/pgjdbc)
 ```
 :::
 
@@ -138,8 +138,8 @@ Has support for callbacks, promises, async/await, connection pooling, prepared
 statements, cursors, streaming results, C/C++ bindings, rich type parsing, and more.
 ```
 ```{sd-item}
-[![](https://img.shields.io/npm/v/pg?label=latest&color=blue)](https://github.com/brianc/node-postgres)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#node-postgres)
+[![Latest release of pg on npm](https://img.shields.io/npm/v/pg?label=latest&color=blue)](https://github.com/brianc/node-postgres)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#node-postgres)
 ```
 :::
 
@@ -153,8 +153,8 @@ statements, cursors, streaming results, C/C++ bindings, rich type parsing, and m
 For connecting to CrateDB from PHP, supporting its PDO interface.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/php/php-src?label=latest)](https://github.com/php/php-src/tree/master/ext/pdo_pgsql)
-[![](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/php-pdo)
+[![Latest release of php/php-src](https://img.shields.io/github/v/tag/php/php-src?label=latest)](https://github.com/php/php-src/tree/master/ext/pdo_pgsql)
+[![Runnable example](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/php-pdo)
 ```
 :::
 
@@ -170,8 +170,8 @@ AMPHP is a collection of high-quality, event-driven libraries for PHP
 designed with fibers and concurrency in mind.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/amphp/postgres?label=latest)](https://github.com/amphp/postgres)
-[![](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/php-amphp)
+[![Latest release of amphp/postgres](https://img.shields.io/github/v/tag/amphp/postgres?label=latest)](https://github.com/amphp/postgres)
+[![Runnable example](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/php-amphp)
 ```
 :::
 
@@ -186,8 +186,8 @@ For connecting to CrateDB from Python, supporting Python's async implementations
 using the PEP-3156/tulip framework.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/aio-libs/aiopg?label=latest)](https://github.com/aio-libs/aiopg)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#aiopg)
+[![Latest release of aio-libs/aiopg](https://img.shields.io/github/v/tag/aio-libs/aiopg?label=latest)](https://github.com/aio-libs/aiopg)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#aiopg)
 ```
 :::
 
@@ -201,8 +201,8 @@ using the PEP-3156/tulip framework.
 For connecting to CrateDB from Python, supporting Python's async implementations.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/MagicStack/asyncpg?label=latest)](https://github.com/MagicStack/asyncpg)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#asyncpg)
+[![Latest release of MagicStack/asyncpg](https://img.shields.io/github/v/tag/MagicStack/asyncpg?label=latest)](https://github.com/MagicStack/asyncpg)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#asyncpg)
 ```
 :::
 
@@ -216,8 +216,8 @@ For connecting to CrateDB from Python, supporting Python's async implementations
 For connecting to CrateDB from Python, supporting Python's async implementations.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/psycopg/psycopg?label=latest)](https://github.com/psycopg/psycopg)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#psycopg3)
+[![Latest release of psycopg/psycopg](https://img.shields.io/github/v/tag/psycopg/psycopg?label=latest)](https://github.com/psycopg/psycopg)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#psycopg3)
 ```
 :::
 
@@ -253,8 +253,8 @@ The drivers listed here all use the [CrateDB HTTP interface].
 A JavaScript library connecting to the CrateDB HTTP API.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/megastef/node-crate?label=latest)](https://github.com/megastef/node-crate)
-[![](https://img.shields.io/badge/example-application-darkcyan)](https://github.com/crate/devrel-shipping-forecast-geo-demo)
+[![Latest release of megastef/node-crate](https://img.shields.io/github/v/tag/megastef/node-crate?label=latest)](https://github.com/megastef/node-crate)
+[![Example application](https://img.shields.io/badge/example-application-darkcyan)](https://github.com/crate/devrel-shipping-forecast-geo-demo)
 ```
 :::
 
@@ -268,8 +268,8 @@ A JavaScript library connecting to the CrateDB HTTP API.
 For connecting to CrateDB from PHP.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/crate-pdo?label=latest)](https://github.com/crate/crate-pdo)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#connect-php)
+[![Latest release of crate/crate-pdo](https://img.shields.io/github/v/tag/crate/crate-pdo?label=latest)](https://github.com/crate/crate-pdo)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#connect-php)
 ```
 :::
 
@@ -283,8 +283,8 @@ For connecting to CrateDB from PHP.
 For connecting to CrateDB from PHP, using DBAL and Doctrine.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/crate-dbal?label=latest)](https://github.com/crate/crate-dbal)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#connect-php)
+[![Latest release of crate/crate-dbal](https://img.shields.io/github/v/tag/crate/crate-dbal?label=latest)](https://github.com/crate/crate-dbal)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#connect-php)
 ```
 :::
 
@@ -298,9 +298,9 @@ For connecting to CrateDB from PHP, using DBAL and Doctrine.
 For connecting to CrateDB from Python. Provides [CrateDB BLOB support].
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/crate-python?label=latest)](https://github.com/crate/crate-python)
-[![](https://img.shields.io/badge/docs-by%20example-darkgreen)][python-dbapi-by-example]
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#crate-python)
+[![Latest release of crate/crate-python](https://img.shields.io/github/v/tag/crate/crate-python?label=latest)](https://github.com/crate/crate-python)
+[![Documentation by example](https://img.shields.io/badge/docs-by%20example-darkgreen)][python-dbapi-by-example]
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#crate-python)
 ```
 :::
 
@@ -314,9 +314,9 @@ For connecting to CrateDB from Python. Provides [CrateDB BLOB support].
 For connecting to CrateDB from Python, using SQLAlchemy.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/sqlalchemy-cratedb?label=latest)](https://github.com/crate/sqlalchemy-cratedb)
-[![](https://img.shields.io/badge/docs-by%20example-darkgreen)][python-sqlalchemy-by-example]
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#sqlalchemy-cratedb)
+[![Latest release of crate/sqlalchemy-cratedb](https://img.shields.io/github/v/tag/crate/sqlalchemy-cratedb?label=latest)](https://github.com/crate/sqlalchemy-cratedb)
+[![Documentation by example](https://img.shields.io/badge/docs-by%20example-darkgreen)][python-sqlalchemy-by-example]
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#sqlalchemy-cratedb)
 ```
 :::
 
@@ -331,7 +331,7 @@ For connecting to CrateDB from Python, supporting Python's async implementations
 by using the `httpx` HTTP client.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/surister/cratedb-async?label=latest)](https://github.com/surister/cratedb-async)
+[![Latest release of surister/cratedb-async](https://img.shields.io/github/v/tag/surister/cratedb-async?label=latest)](https://github.com/surister/cratedb-async)
 ```
 :::
 
@@ -345,9 +345,9 @@ by using the `httpx` HTTP client.
 A Ruby client library for CrateDB.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/crate_ruby?label=latest)](https://github.com/crate/crate_ruby)
-[![](https://img.shields.io/badge/example-snippet-darkcyan)](#ruby)
-[![](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/ruby)
+[![Latest release of crate/crate_ruby](https://img.shields.io/github/v/tag/crate/crate_ruby?label=latest)](https://github.com/crate/crate_ruby)
+[![Example snippet](https://img.shields.io/badge/example-snippet-darkcyan)](#ruby)
+[![Runnable example](https://img.shields.io/badge/example-runnable-darkcyan)](https://github.com/crate/cratedb-examples/tree/main/by-language/ruby)
 ```
 :::
 
@@ -361,7 +361,7 @@ A Ruby client library for CrateDB.
 Ruby on Rails ActiveRecord adapter for CrateDB.
 ```
 ```{sd-item}
-[![](https://img.shields.io/github/v/tag/crate/activerecord-crate-adapter?label=latest)](https://github.com/crate/activerecord-crate-adapter)
+[![Latest release of crate/activerecord-crate-adapter](https://img.shields.io/github/v/tag/crate/activerecord-crate-adapter?label=latest)](https://github.com/crate/activerecord-crate-adapter)
 ```
 :::
 

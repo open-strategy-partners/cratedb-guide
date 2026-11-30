@@ -41,23 +41,23 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-apache-superset.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-apache-superset.yml?branch=main&label=Apache Superset" loading="lazy"></a>
+    <img alt="Apache Superset test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-apache-superset.yml?branch=main&label=Apache Superset" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-cratedb-toolkit.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-cratedb-toolkit.yml?branch=main&label=CrateDB Toolkit" loading="lazy"></a>
+    <img alt="CrateDB Toolkit test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-cratedb-toolkit.yml?branch=main&label=CrateDB Toolkit" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-grafana.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-grafana.yml?branch=main&label=Grafana" loading="lazy"></a>
+    <img alt="Grafana test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-grafana.yml?branch=main&label=Grafana" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-ingestr.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-ingestr.yml?branch=main&label=Ingestr" loading="lazy"></a>
+    <img alt="Ingestr test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-ingestr.yml?branch=main&label=Ingestr" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-metabase.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-metabase.yml?branch=main&label=Metabase" loading="lazy"></a>
+    <img alt="Metabase test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-metabase.yml?branch=main&label=Metabase" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-pgpool.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-pgpool.yml?branch=main&label=Pgpool-II" loading="lazy"></a>
+    <img alt="Pgpool-II test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-pgpool.yml?branch=main&label=Pgpool-II" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-records.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-records.yml?branch=main&label=Records" loading="lazy"></a>
+    <img alt="Records test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-records.yml?branch=main&label=Records" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-roapi.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-roapi.yml?branch=main&label=ROAPI" loading="lazy"></a>
+    <img alt="ROAPI test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-roapi.yml?branch=main&label=ROAPI" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/application-tinyetl.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-tinyetl.yml?branch=main&label=TinyETL" loading="lazy"></a>
+    <img alt="TinyETL test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/application-tinyetl.yml?branch=main&label=TinyETL" loading="lazy"></a>
 </td>
 </tr>
 
@@ -67,11 +67,11 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/dataframe-dask.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-dask.yml?branch=main&label=Dask" loading="lazy"></a>
+    <img alt="Dask test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-dask.yml?branch=main&label=Dask" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/dataframe-pandas.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-pandas.yml?branch=main&label=pandas" loading="lazy"></a>
+    <img alt="pandas test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-pandas.yml?branch=main&label=pandas" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/dataframe-polars.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-polars.yml?branch=main&label=Polars" loading="lazy"></a>
+    <img alt="Polars test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/dataframe-polars.yml?branch=main&label=Polars" loading="lazy"></a>
 </td>
 </tr>
 
@@ -81,23 +81,23 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-flink-kafka-java.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-flink-kafka-java.yml?branch=main&label=Apache%20Kafka,%20Apache%20Flink" loading="lazy"></a>
+    <img alt="Apache Kafka, Apache Flink test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-flink-kafka-java.yml?branch=main&label=Apache%20Kafka,%20Apache%20Flink" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-dbt.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-dbt.yml?branch=main&label=dbt" loading="lazy"></a>
+    <img alt="dbt test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-dbt.yml?branch=main&label=dbt" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-dlt.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-dlt.yml?branch=main&label=dlt" loading="lazy"></a>
+    <img alt="dlt test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-dlt.yml?branch=main&label=dlt" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-gradio.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-gradio.yml?branch=main&label=Gradio" loading="lazy"></a>
+    <img alt="Gradio test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-gradio.yml?branch=main&label=Gradio" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-mcp-cratedb.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-mcp-cratedb.yml?branch=main&label=MCP (CrateDB)" loading="lazy"></a>
+    <img alt="MCP (CrateDB) test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-mcp-cratedb.yml?branch=main&label=MCP (CrateDB)" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-mcp-ecosystem.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-mcp-ecosystem.yml?branch=main&label=MCP (Ecosystem)" loading="lazy"></a>
+    <img alt="MCP (Ecosystem) test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-mcp-ecosystem.yml?branch=main&label=MCP (Ecosystem)" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-meltano.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-meltano.yml?branch=main&label=Meltano" loading="lazy"></a>
+    <img alt="Meltano test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-meltano.yml?branch=main&label=Meltano" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-records.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-records.yml?branch=main&label=Records" loading="lazy"></a>
+    <img alt="Records test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-records.yml?branch=main&label=Records" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/framework-streamlit.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-streamlit.yml?branch=main&label=Streamlit" loading="lazy"></a>
+    <img alt="Streamlit test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/framework-streamlit.yml?branch=main&label=Streamlit" loading="lazy"></a>
 </td>
 </tr>
 
@@ -107,33 +107,33 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-csharp-npgsql.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-csharp-npgsql.yml?branch=main&label=C%23 Npgsql" loading="lazy"></a>
+      <img alt="C# Npgsql test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-csharp-npgsql.yml?branch=main&label=C%23 Npgsql" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-csharp-efcore.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-csharp-efcore.yml?branch=main&label=C%23 EF Core" loading="lazy"></a>
+      <img alt="C# EF Core test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-csharp-efcore.yml?branch=main&label=C%23 EF Core" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-elixir-postgrex.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-elixir-postgrex.yml?branch=main&label=Elixir Postgrex" loading="lazy"></a>
+      <img alt="Elixir Postgrex test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-elixir-postgrex.yml?branch=main&label=Elixir Postgrex" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-go-pgx.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-go-pgx.yml?branch=main&label=Go pgx" loading="lazy"></a>
+      <img alt="Go pgx test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-go-pgx.yml?branch=main&label=Go pgx" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-java-maven.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-java-maven.yml?branch=main&label=Java JDBC" loading="lazy"></a>
+      <img alt="Java JDBC test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-java-maven.yml?branch=main&label=Java JDBC" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-java-jooq.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-java-jooq.yml?branch=main&label=Java jOOQ" loading="lazy"></a>
+      <img alt="Java jOOQ test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-java-jooq.yml?branch=main&label=Java jOOQ" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-php-amphp.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-php-amphp.yml?branch=main&label=PHP AMPHP" loading="lazy"></a>
+      <img alt="PHP AMPHP test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-php-amphp.yml?branch=main&label=PHP AMPHP" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-php-pdo.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-php-pdo.yml?branch=main&label=PHP PDO" loading="lazy"></a>
+      <img alt="PHP PDO test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-php-pdo.yml?branch=main&label=PHP PDO" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-python-dbapi.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-dbapi.yml?branch=main&label=Python DB API" loading="lazy"></a>
+      <img alt="Python DB API test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-dbapi.yml?branch=main&label=Python DB API" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-python-sqlalchemy.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-sqlalchemy.yml?branch=main&label=Python SQLAlchemy" loading="lazy"></a>
+      <img alt="Python SQLAlchemy test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-sqlalchemy.yml?branch=main&label=Python SQLAlchemy" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-python-connectorx.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-connectorx.yml?branch=main&label=Python ConnectorX" loading="lazy"></a>
+      <img alt="Python ConnectorX test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-connectorx.yml?branch=main&label=Python ConnectorX" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-python-turbodbc.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-turbodbc.yml?branch=main&label=Python turbodbc" loading="lazy"></a>
+      <img alt="Python turbodbc test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-python-turbodbc.yml?branch=main&label=Python turbodbc" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-r.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-r.yml?branch=main&label=R" loading="lazy"></a>
+      <img alt="R test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-r.yml?branch=main&label=R" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/lang-rust-postgres.yml" target="_blank">
-      <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-rust-postgres.yml?branch=main&label=Rust postgres" loading="lazy"></a>
+      <img alt="Rust postgres test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/lang-rust-postgres.yml?branch=main&label=Rust postgres" loading="lazy"></a>
 </td>
 </tr>
 
@@ -143,7 +143,7 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/notebook-jupyter.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/notebook-jupyter.yml?branch=main&label=Jupyter" loading="lazy"></a>
+    <img alt="Jupyter test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/notebook-jupyter.yml?branch=main&label=Jupyter" loading="lazy"></a>
 </td>
 </tr>
 
@@ -153,11 +153,11 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/testing-testcontainers-java.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-testcontainers-java.yml?branch=main&label=Testcontainers for Java" loading="lazy"></a>
+    <img alt="Testcontainers for Java test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-testcontainers-java.yml?branch=main&label=Testcontainers for Java" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/testing-testcontainers-python.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-testcontainers-python.yml?branch=main&label=Testcontainers for Python" loading="lazy"></a>
+    <img alt="Testcontainers for Python test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-testcontainers-python.yml?branch=main&label=Testcontainers for Python" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/testing-native-python.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-native-python.yml?branch=main&label=Native testing for Python" loading="lazy"></a>
+    <img alt="Native testing for Python test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/testing-native-python.yml?branch=main&label=Native testing for Python" loading="lazy"></a>
 </td>
 </tr>
 
@@ -170,25 +170,25 @@ on behalf of [cratedb-examples] and [academy-fundamentals-course].
 <b>Academy</b>
 <br>
 <a href="https://github.com/crate/academy-fundamentals-course/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/academy-fundamentals-course/tests.yml?branch=main&label=Fundamentals Course" loading="lazy"></a>
+    <img alt="Fundamentals Course test status" src="https://img.shields.io/github/actions/workflow/status/crate/academy-fundamentals-course/tests.yml?branch=main&label=Fundamentals Course" loading="lazy"></a>
 </div>
 <div>
 <b>Machine Learning</b>
 <br>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/ml-langchain.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-langchain.yml?branch=main&label=LangChain" loading="lazy"></a>
+    <img alt="LangChain test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-langchain.yml?branch=main&label=LangChain" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/ml-llamaindex.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-llamaindex.yml?branch=main&label=LlamaIndex" loading="lazy"></a>
+    <img alt="LlamaIndex test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-llamaindex.yml?branch=main&label=LlamaIndex" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/ml-mlflow.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-mlflow.yml?branch=main&label=MLflow" loading="lazy"></a>
+    <img alt="MLflow test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-mlflow.yml?branch=main&label=MLflow" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/ml-pycaret.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-pycaret.yml?branch=main&label=PyCaret" loading="lazy"></a>
+    <img alt="PyCaret test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/ml-pycaret.yml?branch=main&label=PyCaret" loading="lazy"></a>
 </div>
 <div>
 <b>Time Series</b>
 <br>
 <a href="https://github.com/crate/cratedb-examples/actions/workflows/timeseries.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/timeseries.yml?branch=main&label=Time%20Series" loading="lazy"></a>
+    <img alt="Time Series test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-examples/timeseries.yml?branch=main&label=Time%20Series" loading="lazy"></a>
 </div>
 </td>
 </tr>
@@ -211,13 +211,13 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/crate-admin/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-admin/tests.yml?branch=main&label=CrateDB Admin UI" loading="lazy"></a>
+    <img alt="CrateDB Admin UI test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-admin/tests.yml?branch=main&label=CrateDB Admin UI" loading="lazy"></a>
 <a href="https://github.com/crate/crash/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crash/main.yml?branch=master&label=Crash CLI" loading="lazy"></a>
+    <img alt="Crash CLI test status" src="https://img.shields.io/github/actions/workflow/status/crate/crash/main.yml?branch=master&label=Crash CLI" loading="lazy"></a>
 <a href="https://github.com/crate/croud/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/croud/main.yml?branch=master&label=Croud CLI" loading="lazy"></a>
+    <img alt="Croud CLI test status" src="https://img.shields.io/github/actions/workflow/status/crate/croud/main.yml?branch=master&label=Croud CLI" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-mcp/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-mcp/tests.yml?branch=main&label=CrateDB MCP" loading="lazy"></a>
+    <img alt="CrateDB MCP test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-mcp/tests.yml?branch=main&label=CrateDB MCP" loading="lazy"></a>
 </td>
 </tr>
 
@@ -227,21 +227,21 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-airflow-tutorial/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-airflow-tutorial/main.yml?branch=main&label=Airflow" loading="lazy"></a>
+    <img alt="Airflow test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-airflow-tutorial/main.yml?branch=main&label=Airflow" loading="lazy"></a>
 <a href="https://github.com/crate/dbt-cratedb2/actions/workflows/integration-tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/dbt-cratedb2/integration-tests.yml?branch=main&label=dbt" loading="lazy"></a>
+    <img alt="dbt test status" src="https://img.shields.io/github/actions/workflow/status/crate/dbt-cratedb2/integration-tests.yml?branch=main&label=dbt" loading="lazy"></a>
 <a href="https://github.com/surister/cratedb-django/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/surister/cratedb-django/tests.yml?branch=master&label=Django" loading="lazy"></a>
+    <img alt="Django test status" src="https://img.shields.io/github/actions/workflow/status/surister/cratedb-django/tests.yml?branch=master&label=Django" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-fivetran-destination/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-fivetran-destination/tests.yml?branch=main&label=Fivetran" loading="lazy"></a>
+    <img alt="Fivetran test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-fivetran-destination/tests.yml?branch=main&label=Fivetran" loading="lazy"></a>
 <a href="https://github.com/crate/langchain-cratedb/actions/workflows/ci.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/langchain-cratedb/ci.yml?branch=main&label=LangChain" loading="lazy"></a>
+    <img alt="LangChain test status" src="https://img.shields.io/github/actions/workflow/status/crate/langchain-cratedb/ci.yml?branch=main&label=LangChain" loading="lazy"></a>
 <a href="https://github.com/crate/meltano-tap-cratedb/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/meltano-tap-cratedb/main.yml?branch=main&label=Meltano Extractor" loading="lazy"></a>
+    <img alt="Meltano Extractor test status" src="https://img.shields.io/github/actions/workflow/status/crate/meltano-tap-cratedb/main.yml?branch=main&label=Meltano Extractor" loading="lazy"></a>
 <a href="https://github.com/crate/meltano-target-cratedb/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/meltano-target-cratedb/main.yml?branch=main&label=Meltano Loader" loading="lazy"></a>
+    <img alt="Meltano Loader test status" src="https://img.shields.io/github/actions/workflow/status/crate/meltano-target-cratedb/main.yml?branch=main&label=Meltano Loader" loading="lazy"></a>
 <a href="https://github.com/crate/mlflow-cratedb/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/mlflow-cratedb/main.yml?branch=main&label=MLflow" loading="lazy"></a>
+    <img alt="MLflow test status" src="https://img.shields.io/github/actions/workflow/status/crate/mlflow-cratedb/main.yml?branch=main&label=MLflow" loading="lazy"></a>
 </td>
 </tr>
 
@@ -251,7 +251,7 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/about/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/about/tests.yml?branch=main&label=About CrateDB" loading="lazy"></a>
+    <img alt="About CrateDB test status" src="https://img.shields.io/github/actions/workflow/status/crate/about/tests.yml?branch=main&label=About CrateDB" loading="lazy"></a>
 </td>
 </tr>
 
@@ -261,7 +261,7 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/cratedb-prometheus-adapter/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-prometheus-adapter/tests.yml?branch=main&label=CrateDB Prometheus Adapter" loading="lazy"></a>
+    <img alt="CrateDB Prometheus Adapter test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-prometheus-adapter/tests.yml?branch=main&label=CrateDB Prometheus Adapter" loading="lazy"></a>
 </td>
 </tr>
 
@@ -271,7 +271,7 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/crate-operator/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-operator/main.yaml?branch=master&label=CrateDB Kubernetes Operator" loading="lazy"></a>
+    <img alt="CrateDB Kubernetes Operator test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-operator/main.yaml?branch=master&label=CrateDB Kubernetes Operator" loading="lazy"></a>
 </td>
 </tr>
 
@@ -281,16 +281,16 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/commons-codec/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/commons-codec/tests.yml?branch=main&label=commons-codec" loading="lazy"></a>
+    <img alt="commons-codec test status" src="https://img.shields.io/github/actions/workflow/status/crate/commons-codec/tests.yml?branch=main&label=commons-codec" loading="lazy"></a>
 <br>
 <a href="https://github.com/crate/cratedb-toolkit/actions/workflows/main.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/main.yml?branch=main&label=CrateDB Toolkit" loading="lazy"></a>
+    <img alt="CrateDB Toolkit test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/main.yml?branch=main&label=CrateDB Toolkit" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-toolkit/actions/workflows/dynamodb.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/dynamodb.yml?branch=main&label=CTK%2BDynamoDB" loading="lazy"></a>
+    <img alt="CTK+DynamoDB test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/dynamodb.yml?branch=main&label=CTK%2BDynamoDB" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-toolkit/actions/workflows/influxdb.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/influxdb.yml?branch=main&label=CTK%2BInfluxDB" loading="lazy"></a>
+    <img alt="CTK+InfluxDB test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/influxdb.yml?branch=main&label=CTK%2BInfluxDB" loading="lazy"></a>
 <a href="https://github.com/crate/cratedb-toolkit/actions/workflows/mongodb.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/mongodb.yml?branch=main&label=CTK%2BMongoDB" loading="lazy"></a>
+    <img alt="CTK+MongoDB test status" src="https://img.shields.io/github/actions/workflow/status/crate/cratedb-toolkit/mongodb.yml?branch=main&label=CTK%2BMongoDB" loading="lazy"></a>
 </td>
 </tr>
 
@@ -300,9 +300,9 @@ to CrateDB.
 </td>
 <td>
 <a href="https://github.com/crate/crate-java-testing/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-java-testing/tests.yml?branch=master&label=crate-java-testing" loading="lazy"></a>
+    <img alt="crate-java-testing test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-java-testing/tests.yml?branch=master&label=crate-java-testing" loading="lazy"></a>
 <a href="https://github.com/crate/pytest-cratedb/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/pytest-cratedb/tests.yml?branch=main&label=pytest-cratedb" loading="lazy"></a>
+    <img alt="pytest-cratedb test status" src="https://img.shields.io/github/actions/workflow/status/crate/pytest-cratedb/tests.yml?branch=main&label=pytest-cratedb" loading="lazy"></a>
 </td>
 </tr>
 
@@ -318,14 +318,14 @@ CI outcomes for a range of client drivers connecting your applications to CrateD
 Adapters, drivers, dialects, and support utilities maintained by CrateDB.
 
 <a href="https://github.com/crate/crate-python/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-python/tests.yml?branch=main&label=crate-python" loading="lazy"></a>
+    <img alt="crate-python test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-python/tests.yml?branch=main&label=crate-python" loading="lazy"></a>
 <a href="https://github.com/crate/sqlalchemy-cratedb/actions/workflows/nightly.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/sqlalchemy-cratedb/nightly.yml?branch=main&label=sqlalchemy-cratedb" loading="lazy"></a>
+    <img alt="sqlalchemy-cratedb test status" src="https://img.shields.io/github/actions/workflow/status/crate/sqlalchemy-cratedb/nightly.yml?branch=main&label=sqlalchemy-cratedb" loading="lazy"></a>
 <br>
 <a href="https://github.com/crate/crate-pdo/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-pdo/tests.yml?branch=main&label=crate-pdo" loading="lazy"></a>
+    <img alt="crate-pdo test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-pdo/tests.yml?branch=main&label=crate-pdo" loading="lazy"></a>
 <a href="https://github.com/crate/crate-dbal/actions/workflows/tests.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/crate/crate-dbal/tests.yml?branch=main&label=crate-dbal" loading="lazy"></a>
+    <img alt="crate-dbal test status" src="https://img.shields.io/github/actions/workflow/status/crate/crate-dbal/tests.yml?branch=main&label=crate-dbal" loading="lazy"></a>
 
 <br>
 <br>

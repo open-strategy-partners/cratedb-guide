@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/marija/288/428_2.png
+avatar-alt: Marija Selakovic
 avatar-link: https://github.com/marijaselakovic
 avatar-outline: muted
 author: Marija Selakovic

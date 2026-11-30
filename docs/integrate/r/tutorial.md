@@ -6,6 +6,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/12958979?v=4
+avatar-alt: Mika Naylor
 avatar-link: https://github.com/autophagy
 avatar-outline: muted
 author: Mika Naylor

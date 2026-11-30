@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/karynsaz/288/611_2.png
+avatar-alt: Karyn Azevedo
 avatar-link: https://github.com/karynzv
 avatar-outline: muted
 author: Karyn Azevedo

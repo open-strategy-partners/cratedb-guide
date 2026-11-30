@@ -11,7 +11,7 @@ that is created, updated, and executed over HTTP endpoints. It allows you to
 decouple SQL from your application while controlling, versioning, and securing
 data access from development to production.
 
-![](https://github.com/surister/queryzen/raw/master/queryzen-docs/docs/concepts/img.png){w=700px}
+![QueryZen architecture: HTTP, Python, and JavaScript clients call the QueryZen REST backend, which runs queries through a task backend against PostgreSQL, CrateDB, or other databases](https://github.com/surister/queryzen/raw/master/queryzen-docs/docs/concepts/img.png){w=700px}
 
 :::{rubric} Features
 :::

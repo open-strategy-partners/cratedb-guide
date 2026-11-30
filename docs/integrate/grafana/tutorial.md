@@ -5,6 +5,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/60756253?v=4
+avatar-alt: Carlota Soto
 avatar-link: https://github.com/carlotasoto
 avatar-outline: muted
 author: Carlota Soto

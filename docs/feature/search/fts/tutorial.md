@@ -7,6 +7,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/23557193?v=4
+avatar-alt: Georg Traar
 avatar-link: https://github.com/proddata
 avatar-outline: muted
 author: Georg Traar

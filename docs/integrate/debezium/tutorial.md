@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/hernanc/288/676_2.png
+avatar-alt: Hernan Cianfagna
 avatar-link: https://github.com/hlcianfagna
 avatar-outline: muted
 author: Hernan Cianfagna

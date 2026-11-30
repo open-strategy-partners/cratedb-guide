@@ -5,6 +5,7 @@
 ```{article-info}
 ---
 avatar: https://images.squarespace-cdn.com/content/v1/613289e53dda745d13a61433/1634312742942-5UOECGMLC277DP2NC7V9/dave.png
+avatar-alt: David Norton
 avatar-outline: muted
 author: David Norton, Qualtrics Text iQ
 date: June 29, 2018

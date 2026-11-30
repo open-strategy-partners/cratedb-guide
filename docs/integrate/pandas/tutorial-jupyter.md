@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/rafaelasantana/288/358_2.png
+avatar-alt: Rafaela Santana
 avatar-link: https://github.com/rafaelasantana
 avatar-outline: muted
 author: Rafaela Santana

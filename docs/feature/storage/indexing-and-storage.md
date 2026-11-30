@@ -5,6 +5,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/7926726?v=4
+avatar-alt: Marija Selakovic
 avatar-link: https://github.com/marijaselakovic
 avatar-outline: muted
 author: Marija Selakovic

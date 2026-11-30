@@ -5,6 +5,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/218003?v=4
+avatar-alt: Niklas Schmidtmer
 avatar-link: https://github.com/hammerhead
 avatar-outline: muted
 author: Niklas Schmidtmer

@@ -7,6 +7,7 @@
 :::{article-info}
 ---
 avatar: https://avatars.githubusercontent.com/u/25979206?v=4
+avatar-alt: Fabian Reisegger
 avatar-link: https://github.com/Taliik
 avatar-outline: muted
 author: Fabian Reisegger

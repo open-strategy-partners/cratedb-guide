@@ -4,6 +4,7 @@
 :::{article-info}
 ---
 avatar: https://sea2.discourse-cdn.com/flex020/user_avatar/community.cratedb.com/wierd/288/1080_2.png
+avatar-alt: Wierd van der Haar
 avatar-link: https://github.com/wierdvanderhaar
 avatar-outline: muted
 author: Wierd van der Haar

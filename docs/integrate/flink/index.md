@@ -27,7 +27,7 @@ Systems Award].
 > Apache Flink greatly expanded the use of stream data-processing.
 > Data Pipelines Done Right.
 
-![](https://flink.apache.org/img/flink-home-graphic.png){h=200px}
+![Apache Flink architecture: real-time events and stored data flow into Flink for event-driven applications, streaming pipelines, and stream and batch analytics, with results going to applications, event logs, and databases](https://flink.apache.org/img/flink-home-graphic.png){h=200px}
 
 :::{dropdown} **Managed Flink**
 A few companies are specializing in offering managed Flink services.
