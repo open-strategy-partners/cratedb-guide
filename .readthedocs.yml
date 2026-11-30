@@ -5,6 +5,12 @@ build:
   tools:
     python: "3.14"
   jobs:
+    # Fetch the full Git history, so `sphinx-last-updated-by-git` can
+    # determine the date of the last commit to each page.
+    # https://docs.readthedocs.io/en/stable/build-customization.html#unshallow-git-clone
+    post_checkout:
+      - git fetch --unshallow || true
+
     # Install `uv`.
     # https://docs.readthedocs.io/en/stable/build-customization.html#install-dependencies-with-uv
     pre_create_environment:
