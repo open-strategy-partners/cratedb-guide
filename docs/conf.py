@@ -16,6 +16,28 @@ if "linkcheck_anchors_ignore_for_url" not in globals():
 # This is a project without versioning.
 sitemap_url_scheme = "{link}"
 
+# Don't build include fragments as pages of their own.
+# Other pages embed them with the `include` directive, which reads the
+# source file directly, so excluding them here keeps them out of the
+# HTML output and the sitemap, without changing the pages that use them.
+exclude_patterns += [
+    "_include/**",
+    "connect/_cratedb.md",
+    "connect/java/_driver_options.md",
+    "connect/java/_jdbc_example.md",
+    "connect/odbc/configure.md",
+    "connect/odbc/install.md",
+    "connect/odbc/install-dropdown.md",
+    "connect/odbc/links.md",
+    "install/_control-linux.md",
+    "install/_post-install.md",
+]
+
+# Keep untitled orphan pages out of the sitemap.
+sitemap_excludes += [
+    "integrate/kafka/attic.html",
+]
+
 # Disable version chooser.
 html_context.update({
     "display_version": False,
